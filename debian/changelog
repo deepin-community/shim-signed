@@ -1,3 +1,9 @@
+shim-signed (1.36.12) unstable; urgency=medium
+
+  * update shimx64.efi with MSFT UEFI CA 2011/2023 dual-sign and UOS UEFI DB signatures
+
+ -- zhouzilong <zhouzilong@uniontech.com>  Mon, 07 Dec 2026 19:05:00 +0800
+
 shim-signed (1.36.11) unstable; urgency=medium
 
   * Non-maintainer upload.
